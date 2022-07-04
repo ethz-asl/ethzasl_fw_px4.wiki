@@ -1,0 +1,1 @@
+The pinout of the RFD900 is as the following
